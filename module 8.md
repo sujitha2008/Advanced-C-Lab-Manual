@@ -1,10 +1,16 @@
 EXP NO:6 C PROGRAM PRINT THE LOWERCASE ENGLISH WORD CORRESPONDING TO THE NUMBER
+
 Aim:
+
 To write a C program print the lowercase English word corresponding to the number
+
 Algorithm:
+
 1.	Start
 - Initialize an integer variable n.
+  
 2.	Input Validation
+
 3.	Switch Statement cases.
 -	Case 5: Print "seventy one"
 -	Case 6: Print "seventy two"
@@ -12,6 +18,7 @@ Algorithm:
 -	...
 -	Case 13: Print "seventy nine"
 -	Default: Print "Greater than 13"
+
 4.	Exit the program.
  
 Program:
@@ -84,20 +91,63 @@ Free the memory allocated for each string in s Free the memory allocated for s
  
 Program:
 
-//type your code here
+```
+#include <stdio.h>
+#include <string.h>
+int main()
+{
+    int n;
+    char s[10][20], temp[20];
 
+    scanf("%d", &n);
 
+    for(int i = 0; i < n; i++)
+        scanf("%s", s[i]);
+    for(int i = 0; i < n; i++)
+        for(int j = i + 1; j < n; j++)
+            if(strcmp(s[i], s[j]) > 0)
+            {
+                strcpy(temp, s[i]);
+                strcpy(s[i], s[j]);
+                strcpy(s[j], temp);
+            }
 
+    do
+    {
+        for(int i = 0; i < n; i++)
+            printf("%s ", s[i]);
+        printf("\n");
+
+        int i = n - 2;
+        while(i >= 0 && strcmp(s[i], s[i + 1]) >= 0)
+            i--;
+
+        if(i < 0) break;
+
+        int j = n - 1;
+        while(strcmp(s[i], s[j]) >= 0)
+            j--;
+
+        strcpy(temp, s[i]);
+        strcpy(s[i], s[j]);
+        strcpy(s[j], temp);
+
+        for(int l = i + 1, r = n - 1; l < r; l++, r--)
+        {
+            strcpy(temp, s[l]);
+            strcpy(s[l], s[r]);
+            strcpy(s[r], temp);
+        }
+
+    } while(1);
+
+    return 0;
+}
+```
 
 Output:
 
-
-//paste your output here
-
-
-
-
-
+<img width="326" height="285" alt="image" src="https://github.com/user-attachments/assets/a0532bef-d75a-4a44-8695-fd180dec9646" />
 
 Result:
 Thus, the program is verified successfully
@@ -116,21 +166,31 @@ Algorithm:
 7.	End
  
 Program:
-
-//type your code here
-
-
-
+```
+#include <stdio.h>
+int main()
+{
+    int n;
+    scanf("%d",&n);
+    for(int i=0;i<2*n-1;i++)
+    {
+        for(int j=0;j<2*n-1;j++)
+        {
+            int a=i,b=j;
+            if(a>2*n-2-i) a=2*n-2-i;
+            if(b>2*n-2-j) b=2*n-2-j;
+            int min = a < b ? a:b;
+            printf("%d ",n-min);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+```
 
 Output:
 
-
-//paste your output here
-
-
-
-
-
+<img width="482" height="495" alt="image" src="https://github.com/user-attachments/assets/8a386dff-023b-40f0-bc87-0d27ff3cec5f" />
 
 Result:
 Thus, the program is verified successfully
