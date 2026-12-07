@@ -23,25 +23,37 @@ Algorithm:
  
 Program:
 
-//type your code here
-
-
-
+```
+#include <stdio.h>
+int main()
+{
+    int n;
+    scanf("%d",&n);
+    switch(n)
+    {
+        case 11:printf("eleven");break;
+        case 12:printf("twelve");break;
+        case 13:printf("thirteen");break;
+        case 14:printf("fourteen");break;
+        case 15:printf("fifteen");break;
+        case 16:printf("sixteen");break;
+        case 17:printf("seventeen");break;
+        case 18:printf("eighteen");break;
+        case 19:printf("nineteen");break;
+        default:printf("Greater than 19");
+        return 0;
+    }
+}
+```
 
 Output:
 
-
-//paste your output here
-
-
-
-
-
+<img width="445" height="172" alt="image" src="https://github.com/user-attachments/assets/3ee1c834-2582-4e70-b1cf-b3877ac842ed" />
 
 Result:
 Thus, the program is verified successfully
  
-EXP NO:7 C PROGRAM TO PRINT TEN SPACE-SEPARATED INTEGERS     IN A SINGLE  LINE DENOTING THE FREQUENCY OF EACH DIGIT FROM 0 TO 3 .
+EXP NO:7 C PROGRAM TO PRINT TEN SPACE-SEPARATED INTEGERS IN A SINGLE  LINE DENOTING THE FREQUENCY OF EACH DIGIT FROM 0 TO 3 .
 Aim:
 To write a C program to print ten space-separated integers in a single line denoting the frequency of each digit from 0 to 3.
 Algorithm:
@@ -54,20 +66,31 @@ Algorithm:
  
 Program:
 
-//type your code here
-
-
-
+```
+#include <stdio.h>
+int main()
+{
+    char s[1000];
+    int count[10] = {0};
+    scanf("%s",s);
+    for(int i=0;s[i]!='\0';i++)
+    {
+        if(s[i]>='0'&&s[i]<='9')
+        {
+            count[s[i] - '0']++;
+        }
+    }
+    for(int i=0;i<10;i++)
+    {
+        printf("%d ",count[i]);
+    }
+    return 0;
+}
+```
 
 Output:
 
-
-//paste your output here
-
-
-
-
-
+<img width="652" height="125" alt="image" src="https://github.com/user-attachments/assets/dd842aec-f1e5-402f-b974-c265da7d7973" />
 
 Result:
 Thus, the program is verified successfully
@@ -216,20 +239,25 @@ o	Call the square() function and display the result.
 
 Program:
 
-//type your code here
-
-
-
+```
+#include <stdio.h>
+void square();
+int main(){
+    
+    square();
+    return 0;
+}
+void square(){
+    int a;
+    scanf("%d",&a);
+    float ans = a*a;
+    printf("The square of %d is : %.2f",a,ans);
+}
+```
 
 Output:
 
-
-//paste your output here
-
-
-
-
-
+<img width="353" height="185" alt="image" src="https://github.com/user-attachments/assets/7ae2b720-e863-4131-ad10-309eae45b37f" />
 
 Result:
 Thus, the program is verified successfully
