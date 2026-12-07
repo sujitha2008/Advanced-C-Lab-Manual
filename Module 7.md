@@ -15,18 +15,35 @@ Else
 6.	Return 0
  
 Program:
+```
+#include <stdio.h>
+struct Person
+{
+    int age;
+    char name[20];
+};
+int main()
+{
+    struct Person p[1];
+    scanf("%d", &p[0].age);
+    scanf("%s", p[0].name);
+    printf("Age:%d\n", p[0].age);
+    printf("Name:%s", p[0].name);
+    printf("vaccine:%d\n", p[0].age);
 
-//type your code here
-
-
+    if (p[0].age <= 6)
+        printf("eligibility:no");
+    else 
+       printf("eligibility:yes");
+    return 0;
+}
+```
 Output:
 
-//paste your output here
-
+<img width="560" height="212" alt="image" src="https://github.com/user-attachments/assets/5e039d8a-9209-49aa-afa4-75d6a5b50152" />
 
 Result:
 Thus, the program is verified successfully. 
-
 
 
 EXP NO:2 C PROGRAM FOR PASSING STRUCTURES AS FUNCTION ARGUMENTS AND RETURNING A STRUCTURE FROM A FUNCTION
@@ -43,23 +60,40 @@ Algorithm:
 7.	Return 0
  
 Program:
-
-//type your code here
-
-
-
-
+```
+#include <stdio.h>
+struct Data
+{
+    int num1;
+    int num2;
+};
+struct Result
+{
+    int sum;
+};
+struct Result processData(struct Data d)
+{
+    struct Result r;
+    r.sum = d.num1 + d.num2;
+    return r;
+}
+int main()
+{
+    struct Data input;
+    struct Result output;
+    scanf("%d", &input.num1);
+    scanf("%d", &input.num2);
+    output = processData(input);
+    printf("%d", output.sum);
+    return 0;
+}
+```
 Output:
 
-
-//paste your output here
-
-
-
+<img width="293" height="231" alt="image" src="https://github.com/user-attachments/assets/2b181e7b-fb3c-4159-b52f-f776c1e1fcdd" />
 
 Result:
 Thus, the program is verified successfully
-
 
  
 EXP.NO:3 C PROGRAM TO READ A FILE NAME FROM USER AND WRITE THAT FILE USING FOPEN()
@@ -85,25 +119,29 @@ Use scanf to input the file name into the name array.
 5.	Return 0 to indicate successful program execution.
  
 Program:
-
-//type your code here
-
-
-
-
+```
+#include <stdio.h>
+int main()
+{
+    FILE *fp;
+    char filename[50];
+    scanf("%s", filename);
+    fp = fopen(filename, "w");
+    if (fp == NULL)
+    {
+        printf("File cannot be created");
+        return 1;
+    }
+    printf("%s File Created Successfully\n", filename);
+    printf("%s File Opened\n", filename);
+    fclose(fp);
+    printf("%s File Closed", filename);
+    return 0;
+}
+```
 Output:
 
-
-//paste your output here
-
-
-
-
-
-
-
-
-
+<img width="927" height="307" alt="image" src="https://github.com/user-attachments/assets/9706e538-200e-4c44-b4fd-9738052cec70" />
 
 
 Result:
@@ -133,19 +171,47 @@ Use scanf to input the file name into the name array and the number of strings i
  
 Program:
 
-//type your code here
+```
+#include <stdio.h>
 
+int main()
+{
+    FILE *fp;
+    char filename[50];
+    char text[100];
+    int n, i;
 
+    scanf("%s", filename);
 
+    fp = fopen(filename, "w");
+
+    if (fp == NULL)
+    {
+        printf("File cannot be opened");
+        return 1;
+    }
+
+    printf("%s Opened\n", filename);
+
+    scanf("%d", &n);
+
+    for(i = 0; i < n; i++)
+    {
+        scanf("%s", text);
+        fprintf(fp, "%s\n", text);
+    }
+
+    fclose(fp);
+
+    printf("Data added Successfully");
+
+    return 0;
+}
+```
 
 Output:
 
-
-//paste your output here
-
-
-
-
+<img width="633" height="277" alt="image" src="https://github.com/user-attachments/assets/75cf5cde-1686-4685-bd38-bbea47acef73" />
 
 
 Result:
@@ -186,21 +252,40 @@ Algorithm:
 13.End the program by returning 0.
 
 Program:
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 
-//type your code here
+typedef struct {
+    char subject[50];
+    int marks;
+}Student;
 
+int main() {
+    int n;
+    scanf("%d", &n);
 
+    Student *students = (Student *)malloc(n * sizeof(Student));
 
+    for (int i = 0; i < n; i++) {
+        scanf("%s", students[i].subject);
+        scanf("%d", &students[i].marks);
+    }
+
+    for (int i = 0; i < n; i++) {
+        printf("%s  %d\n", students[i].subject, students[i].marks);
+    }
+
+    free(students);
+
+    return 0;
+}
+```
 
 Output:
 
-
-//paste your output here
-
-
-
-
-
+<img width="442" height="296" alt="image" src="https://github.com/user-attachments/assets/742a4c20-49ae-42d1-91d1-0ce4dd7632d8" />
 
 Result:
 Thus, the program is verified successfully
