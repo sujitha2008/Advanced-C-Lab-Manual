@@ -50,12 +50,19 @@ Output:
 
 <img width="445" height="172" alt="image" src="https://github.com/user-attachments/assets/3ee1c834-2582-4e70-b1cf-b3877ac842ed" />
 
+
 Result:
+
 Thus, the program is verified successfully
+
+
  
 EXP NO:7 C PROGRAM TO PRINT TEN SPACE-SEPARATED INTEGERS IN A SINGLE  LINE DENOTING THE FREQUENCY OF EACH DIGIT FROM 0 TO 3 .
+
 Aim:
+
 To write a C program to print ten space-separated integers in a single line denoting the frequency of each digit from 0 to 3.
+
 Algorithm:
 1.	Start
 2.	Declare char array a[50] outer loop for each digit from 0 to 3
@@ -92,14 +99,20 @@ Output:
 
 <img width="652" height="125" alt="image" src="https://github.com/user-attachments/assets/dd842aec-f1e5-402f-b974-c265da7d7973" />
 
+
 Result:
+
 Thus, the program is verified successfully
 
+
 EXP NO:8 C PROGRAM TO PRINT ALL OF ITS PERMUTATIONS IN STRICT LEXICOGRAPHICAL ORDER.
+
 Aim:
+
 To write a C program to print all of its permutations in strict lexicographical order.
 
 Algorithm:
+
 1.	Start
 2.	Declare variables s (pointer to an array of strings) and n (number of strings)
 
@@ -172,14 +185,18 @@ Output:
 
 <img width="326" height="285" alt="image" src="https://github.com/user-attachments/assets/a0532bef-d75a-4a44-8695-fd180dec9646" />
 
+
 Result:
 Thus, the program is verified successfully
  
-EXP NO:9 C PROGRAM PRINT A PATTERN OF NUMBERS FROM 1 TO N AS
-SHOWN BELOW.
+EXP NO:9 C PROGRAM PRINT A PATTERN OF NUMBERS FROM 1 TO N AS SHOWN BELOW.
+
 Aim:
+
 To write a C program to print a pattern of numbers from 1 to n as shown below.
+
 Algorithm:
+
 1.	Start
 2.	Declare integer variables n, i, j, min
 3.	Read the value of n from the user
@@ -215,8 +232,11 @@ Output:
 
 <img width="482" height="495" alt="image" src="https://github.com/user-attachments/assets/8a386dff-023b-40f0-bc87-0d27ff3cec5f" />
 
+
 Result:
+
 Thus, the program is verified successfully
+
 
 EXP NO:10 C PROGRAM TO FIND A SQUARE  OF NUMBER USING FUNCTION WITHOUT ARGUMENTS WITH RETURN TYPE
 
@@ -259,7 +279,9 @@ Output:
 
 <img width="353" height="185" alt="image" src="https://github.com/user-attachments/assets/7ae2b720-e863-4131-ad10-309eae45b37f" />
 
+
 Result:
+
 Thus, the program is verified successfully
 
 
