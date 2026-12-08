@@ -1,4 +1,4 @@
-<img width="638" height="445" alt="image" src="https://github.com/user-attachments/assets/f5765905-302b-4c98-aa5b-5221616a4747" />EXP NO:11 C PROGRAM TO DISPLAY STACK ELEMENTS USING AN ARRAY.
+EXP NO:11 C PROGRAM TO DISPLAY STACK ELEMENTS USING AN ARRAY.
 
 Aim:
 To write a C program to display stack elements using an array.
