@@ -106,20 +106,27 @@ Thus, the program is verified successfully
 ### EXP NO:8 C PROGRAM TO PRINT ALL OF ITS PERMUTATIONS IN STRICT LEXICOGRAPHICAL ORDER.
 
 ### AIM:
+
 To write a C program to print all of its permutations in strict lexicographical order.
 
 ### ALGORITHM:
 
 1.	Start
+
 2.	Declare variables s (pointer to an array of strings) and n (number of strings)
+
 
 3.	Memory Allocation
 Dynamically allocate memory for s to store an array of strings
+
 4.	Input
 Read the number of strings n from the user Dynamically allocate memory for each string in s
+
 5.	Permutation Generation Loop
+
 6.	Memory Deallocation
 Free the memory allocated for each string in s Free the memory allocated for s
+
 7.	End
  
 ### PROGRAM:
@@ -182,9 +189,10 @@ int main()
 
 <img width="326" height="285" alt="image" src="https://github.com/user-attachments/assets/a0532bef-d75a-4a44-8695-fd180dec9646" />
 
-
 ### RESULT:
+
 Thus, the program is verified successfully
+
  
 ### EXP NO:9 C PROGRAM PRINT A PATTERN OF NUMBERS FROM 1 TO N AS SHOWN BELOW.
 
@@ -193,15 +201,23 @@ Thus, the program is verified successfully
 To write a C program to print a pattern of numbers from 1 to n as shown below.
 
 ### ALGORITHM:
+
 1.	Start
+
 2.	Declare integer variables n, i, j, min
+
 3.	Read the value of n from the user
+
 4.	Calculate the length of the side of the square matrix: len = n * 2 - 1
+
 5.	Matrix Generation Loop
+
 6.	Calculate min as the minimum distance to the borders
+
 7.	End
  
 ### PROGRAM:
+
 ```
 #include <stdio.h>
 int main()
@@ -242,14 +258,18 @@ To write a C program that calculates the square of a number using a function tha
 ### ALGORITHM:
 
 1.	Start.
+
 2.	Define a function square() with no parameters. This function will return an integer value.
+
 3.	Inside the function:
 o	Declare an integer variable to store the number.
 o	Ask the user to input a number.
 o	Calculate the square of the number (multiply the number by itself).
 o	Return the squared value.
+
 4.	In the main function:
 o	Call the square() function and display the result.
+
 5.	End.
 
 ### PROGRAM:
@@ -273,7 +293,6 @@ void square(){
 ### OUTPUT:
 
 <img width="353" height="185" alt="image" src="https://github.com/user-attachments/assets/7ae2b720-e863-4131-ad10-309eae45b37f" />
-
 
 ### RESULT:
 
